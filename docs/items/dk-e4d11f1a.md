@@ -2,8 +2,8 @@
 id: dk-e4d11f1a
 type: feature
 created: 2026-10-28
-status: wip
-since: 2026-10-28
+status: verify
+since: 2026-12-27
 area: android
 priority: P1
 rank: yt
